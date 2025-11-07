@@ -39,9 +39,3 @@ Automated solution for candidate ID `077ede8e-f818-46f7-a337-c20dd965ba60`. Ever
 - `npx tsx src/debug-polys.ts` logs the coordinates of every polyanet.
 - `npx tsx src/cleanup-extra-polys.ts` removes any leftover polyanets outside the Phase 1 bounding box (rarely needed after the automated cleanup, but useful during debugging).
 - `npx tsx src/compare.ts` diffs the live map against the goal map and reports any mismatches.
-
-## Next improvements (if this were a longer project)
-
-- Add integration tests that mock the API and assert request payloads.
-- Persist audit logs for each run (useful when handing work off to reviewers).
-- Extend the builder to support custom patterns beyond the provided goal map.
