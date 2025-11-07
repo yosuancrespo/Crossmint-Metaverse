@@ -1,0 +1,23 @@
+{
+  "name": "crossmint-megaverse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "phase1": "tsx src/phase1.ts",
+    "phase2": "tsx src/phase2.ts",
+    "reset:phase1": "tsx src/phase1.ts --delete",
+    "reset:phase2": "tsx src/phase2.ts --delete"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "p-limit": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
